@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO anjo76/angelscript
-    REF d0f4fbdd3fc5e5366250d65edeba43b629e10069
-    SHA512 510afdf98e79afa983de894df5582767d0598bd624d7a208bc0ebd3561febfc8a14d261f9679767f7c1362f9ad3c5e9cf68f136f241055e9c76f50e4a070e3df
+    REF 1a20d1bb6054589926c70001f1c594d5e50d1504
+    SHA512 5566219ee7c63b0647350f5cd9cca5f98a9d69feb41fadb0ecdc9f89b080aa20d80e34e3ddf09fb3819fcf3adeff2f88959b2e6aeae12fad8d479a8a75758dda
     HEAD_REF master
     PATCHES
         mark-threads-private.patch
